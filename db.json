@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "id": 4,
+      "imageUrl": "https://picsum.photos/200",
+      "name": "testName1",
+      "count": "4",
+      "size": {
+        "width": "900",
+        "height": "900"
+      },
+      "weight": "1 kg",
+      "comments": []
+    },
+    {
+      "id": 5,
+      "imageUrl": "https://picsum.photos/200",
+      "name": "testName1",
+      "count": "4",
+      "size": {
+        "width": "900",
+        "height": "900"
+      },
+      "weight": "1 kg",
+      "comments": []
+    },
+    {
+      "id": 6,
+      "imageUrl": "https://picsum.photos/200",
+      "name": "testName1",
+      "count": "4",
+      "size": {
+        "width": "900",
+        "height": "900"
+      },
+      "weight": "1 kg",
+      "comments": []
+    },
+    {
+      "id": 7,
+      "imageUrl": "https://picsum.photos/200",
+      "name": "testName1",
+      "count": "4",
+      "size": {
+        "width": "900",
+        "height": "900"
+      },
+      "weight": "1 kg",
+      "comments": []
+    },
+    {
+      "id": 8,
+      "imageUrl": "https://picsum.photos/200",
+      "name": "AtestFilter",
+      "count": "3",
+      "size": {
+        "width": "304",
+        "height": "540"
+      },
+      "weight": "500g",
+      "comments": []
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "productId": 1,
+      "description": "some comment 1",
+      "date": "14:00 22.08.2021"
+    },
+    {
+      "id": "2",
+      "productId": 1,
+      "description": "some comment 2",
+      "date": "14:00 22.08.2021"
+    },
+    {
+      "id": "3",
+      "productId": 1,
+      "description": "some comment 3",
+      "date": "14:00 22.08.2021"
+    }
+  ]
+}
